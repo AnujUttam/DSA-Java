@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1004-max-consecutive-ones-iii](https://github.com/AnujUttam/DSA-Java/tree/master/1004-max-consecutive-ones-iii) |
 | [1254-number-of-closed-islands](https://github.com/AnujUttam/DSA-Java/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/AnujUttam/DSA-Java/tree/master/1267-count-servers-that-communicate) |
+| [1357-apply-discount-every-n-orders](https://github.com/AnujUttam/DSA-Java/tree/master/1357-apply-discount-every-n-orders) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/AnujUttam/DSA-Java/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1480-running-sum-of-1d-array](https://github.com/AnujUttam/DSA-Java/tree/master/1480-running-sum-of-1d-array) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/AnujUttam/DSA-Java/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -74,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0567-permutation-in-string](https://github.com/AnujUttam/DSA-Java/tree/master/0567-permutation-in-string) |
 | [0904-fruit-into-baskets](https://github.com/AnujUttam/DSA-Java/tree/master/0904-fruit-into-baskets) |
 | [1096-brace-expansion-ii](https://github.com/AnujUttam/DSA-Java/tree/master/1096-brace-expansion-ii) |
+| [1357-apply-discount-every-n-orders](https://github.com/AnujUttam/DSA-Java/tree/master/1357-apply-discount-every-n-orders) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/AnujUttam/DSA-Java/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/AnujUttam/DSA-Java/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [1590-make-sum-divisible-by-p](https://github.com/AnujUttam/DSA-Java/tree/master/1590-make-sum-divisible-by-p) |
@@ -477,4 +479,8 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [3934-smallest-unique-subarray](https://github.com/AnujUttam/DSA-Java/tree/master/3934-smallest-unique-subarray) |
+## Design
+|  |
+| ------- |
+| [1357-apply-discount-every-n-orders](https://github.com/AnujUttam/DSA-Java/tree/master/1357-apply-discount-every-n-orders) |
 <!---LeetCode Topics End-->
